@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_SUGARUSD_Sugar_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_SUGARUSD_Sugar_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 2513,
+  "row_count": 2943,
   "first_candle": {
     "time": 1796113800,
     "Time": "2026-12-01T08:30:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 1
   },
   "last_candle": {
-    "time": 1796733960,
-    "Time": "2026-12-08T12:46:00.000000000Z",
-    "open": 0.17202,
-    "high": 0.17202,
-    "low": 0.17202,
-    "close": 0.17202,
-    "volume": 1
+    "time": 1796821920,
+    "Time": "2026-12-09T13:12:00.000000000Z",
+    "open": 0.17358,
+    "high": 0.17364,
+    "low": 0.17344,
+    "close": 0.17364,
+    "volume": 9
   },
   "csv_file": "OANDA_SUGARUSD_Sugar_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 2513,
+  "csv_row_count": 2943,
   "csv_first_candle": {
     "time": 1796113800,
     "Time": "2026-12-01T08:30:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 1
   },
   "csv_last_candle": {
-    "time": 1796733960,
-    "Time": "2026-12-08T12:46:00.000000000Z",
-    "open": 0.17202,
-    "high": 0.17202,
-    "low": 0.17202,
-    "close": 0.17202,
-    "volume": 1
+    "time": 1796821920,
+    "Time": "2026-12-09T13:12:00.000000000Z",
+    "open": 0.17358,
+    "high": 0.17364,
+    "low": 0.17344,
+    "close": 0.17364,
+    "volume": 9
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-08T12:47:50.000000000Z",
-  "generated_at": "2026-12-08T12:47:50.000000000Z",
+  "verified_at": "2026-12-09T13:13:12.000000000Z",
+  "generated_at": "2026-12-09T13:13:12.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-07T10:17:00Z",
-        "to": "2026-12-08T12:47:00Z",
+        "from": "2026-12-08T12:41:00Z",
+        "to": "2026-12-09T13:13:00Z",
         "code": 200,
         "msg": "OK"
       }
